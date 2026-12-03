@@ -1594,3 +1594,46 @@ body.dark {
 #research-themes #profile + p {
   margin-top: 1rem;
 }
+
+/*************************************************
+ *  New paper banner (home page)
+ **************************************************/
+
+.paper-alert {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  background: rgba(246, 198, 213, 0.4);
+  border-left: 4px solid #a01e46;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.paper-alert-label {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0 0.5rem;
+  background: #a01e46;
+  color: #f8f8f8;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-radius: 3px;
+}
+
+.paper-alert .btn {
+  margin-left: 0.5rem;
+}
+
+.paper-alert-label {
+  flex-shrink: 0;
+}
+
+.paper-alert-title {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
