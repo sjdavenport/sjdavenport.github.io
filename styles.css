@@ -1586,11 +1586,11 @@ body.dark {
   }
 }
 
-/* Pull "About me" closer to the profile icons on the home page. */
+/* Pull the intro text closer to the profile icons on the home page. */
 #research-themes #profile {
   padding-bottom: 0;
 }
 
-#about-me {
-  margin-top: 0.75rem;
+#research-themes #profile + p {
+  margin-top: 1rem;
 }
