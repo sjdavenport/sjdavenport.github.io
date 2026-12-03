@@ -155,8 +155,8 @@
     let urlHash = window.location.hash.replace('#','');
     let filterValue = '*';
 
-    // Check if hash is numeric.
-    if (urlHash != '' && !isNaN(urlHash)) {
+    // Check if hash names a publication type.
+    if (urlHash != '') {
       filterValue = '.pubtype-' + urlHash;
     }
 

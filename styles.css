@@ -1545,3 +1545,52 @@ body.dark {
   background: rgb(40, 42, 54);
   color: rgb(248, 248, 242);
 }
+
+/*************************************************
+ *  Research theme cards (home page)
+ **************************************************/
+
+.theme-card {
+  background: #fbf8f0;
+}
+
+.theme-card .card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.theme-card h4 a {
+  color: #263548;
+}
+
+.theme-card h4 a:hover {
+  color: #263548;
+  border-bottom-color: #263548;
+}
+
+.theme-card .card-text p {
+  color: #263548;
+  opacity: 0.75;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .theme-grid > div:nth-child(2n+1) {
+    clear: left;
+  }
+}
+
+@media (min-width: 992px) {
+  .theme-grid > div:nth-child(3n+1) {
+    clear: left;
+  }
+}
+
+/* Pull "About me" closer to the profile icons on the home page. */
+#research-themes #profile {
+  padding-bottom: 0;
+}
+
+#about-me {
+  margin-top: 0.75rem;
+}
