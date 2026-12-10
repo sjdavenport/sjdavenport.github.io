@@ -1637,3 +1637,14 @@ body.dark {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+/*************************************************
+ *  Own name in publication lists
+ **************************************************/
+
+/* The body font has no bold weight, so thicken the synthetic bold. */
+.pub-list-item b {
+  color: #171616;
+  font-weight: 700;
+  -webkit-text-stroke: 0.4px #171616;
+}
